@@ -1,22 +1,19 @@
 {
-  "app": "Meu Trampo",
-  "package": "com.motoristacontrole.app.debug",
-  "versionCode": 23,
-  "versionName": "1.4.8",
-  "minSupportedVersionCode": 7,
-  "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.4.8/MeuTrampo-atualizado-v1.4.8-20261127-v23.apk",
-  "sha256": "2C60658B5F9FF1730E76DEC7ACCAD23C5EC4C74CA8C846F5EAA8009F04FE1915",
-  "sizeBytes": 28491518,
-  "publishedAt": "2026-11-28T01:36:41Z",
-  "notes": [
-    "Flutuante compacto com pausa corrida no campo verde e cronometro proprio.",
-    "Alerta sonoro da pausa configuravel, padrao de 15 minutos.",
-    "Avisos sonoros para passageiros com 4 mensagens e atraso configuravel.",
-    "Configuracoes sonoras em Mais Recursos com volume, mensagens e teste.",
-    "Previsao da rotina com faturamento e termino previstos, atualizada pelas pausas.",
-    "Historico de rotas com mapa corrigido e botao Atualizar trajeto.",
-    "Mapas com gestos de dois dedos e tela cheia no Radar, Historico e Explorador.",
-    "Tutorial de novidades e Guia pratico atualizados."
-  ]
+    "app":  "Meu Trampo",
+    "package":  "com.motoristacontrole.app.debug",
+    "versionCode":  24,
+    "versionName":  "1.4.9",
+    "minSupportedVersionCode":  7,
+    "mandatory":  false,
+    "apkUrl":  "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.4.9/MeuTrampo-atualizado-v1.4.9-20261130-v24.apk",
+    "sha256":  "20A6BA03C3C09F0D671AE7F4AD4A1EFFC02C3E989C44DDB2F5DE2DC4EC06521A",
+    "sizeBytes":  28851966,
+    "publishedAt":  "2026-11-30T21:16:17Z",
+    "notes":  [
+                  "Jornada de patentes com tarefas e etapas do Meu KM.",
+                  "Ferramentas reorganizadas e acesso ao Planejamento de Férias.",
+                  "Planejamento de viagem, roteiro, custos, fotos, reserva e metas.",
+                  "Ajustes na previsão de Rotinas e no carregamento do Histórico de Rotas.",
+                  "Tutorial de novidades e Guia Prático atualizados."
+              ]
 }
