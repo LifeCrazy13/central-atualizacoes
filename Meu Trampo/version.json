@@ -1,19 +1,20 @@
 {
     "app": "Meu Trampo",
     "package": "com.motoristacontrole.app.debug",
-    "versionCode": 26,
-    "versionName": "1.5.1",
+    "versionCode": 27,
+    "versionName": "1.5.2",
     "minSupportedVersionCode": 7,
     "mandatory": false,
-    "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.1/MeuTrampo-atualizado-v1.5.1-20261201-v26.apk",
-    "sha256": "4D5A9D0D1EB08F297284B064C24AC96A521123D6A4DAF9FC2701C88A357A8E0A",
-    "sizeBytes": 72980525,
-    "publishedAt": "2026-12-01T22:25:55Z",
+    "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.2/MeuTrampo-atualizado-v1.5.2-20261201-v27.apk",
+    "sha256": "472447F234CB75E12FEBFE57109BA136EE4911B2DF0AAE6BFCA49759B3D64A0B",
+    "sizeBytes": 73095217,
+    "publishedAt": "2026-12-01T23:58:00Z",
     "notes": [
-        "Cards do Termômetro com atualização e posicionamento mais estáveis.",
-        "Campos de tempo Embarque, Viagem e Total no card.",
-        "Faixas de classificação ajustáveis: limite do vermelho e início do verde.",
-        "Campos de tempo e faixas ficam salvos nas preferências do aparelho.",
-        "Tutorial de novidades atualizado."
+        "Reforma completa do Termômetro: critérios por aplicativo com faixa intermediária e cálculo pelos seus custos.",
+        "Card flutuante com três modelos (colorido, branco e moderno) e prévia sem gravar histórico.",
+        "Notificações separadas por aplicativo (Uber e 99) com aviso, cooldown e texto com ganhos e nota.",
+        "Nova tela de Histórico de Chamadas com calendário semanal, resumo do dia, lucros, rotas e endereços.",
+        "Laboratório com ofertas simuladas dos três modelos, leitura incompleta e duas ofertas simultâneas.",
+        "Rotina inicia o Termômetro por padrão; tutorial e guia prático atualizados."
     ]
 }
