@@ -10,15 +10,10 @@
     "sizeBytes":  73036932,
     "publishedAt":  "2026-12-01T14:02:57Z",
     "notes":  [
-                  {
-                      "value":  [
-                                    "Termômetro de Corrida opcional para Uber Motorista e 99 Motorista, com consentimento.",
-                                    "Cards personalizáveis, alertas locais e leitura complementar por imagem.",
-                                    "Histórico manual, estatísticas, mapa de calor e exportação CSV, Excel e PDF.",
-                                    "Prints opcionais, diagnóstico local e orientações de privacidade.",
-                                    "Tutorial de novidades, Guia Prático e verificações de identidade do APK."
-                                ],
-                      "Count":  5
-                  }
+                  "Termômetro de Corrida opcional para Uber Motorista e 99 Motorista, com consentimento.",
+                  "Cards personalizáveis, alertas locais e leitura complementar por imagem.",
+                  "Histórico manual, estatísticas, mapa de calor e exportação CSV, Excel e PDF.",
+                  "Prints opcionais, diagnóstico local e orientações de privacidade.",
+                  "Tutorial de novidades, Guia Prático e verificações de identidade do APK."
               ]
 }
