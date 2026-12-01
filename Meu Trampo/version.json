@@ -1,19 +1,19 @@
 {
-    "app":  "Meu Trampo",
-    "package":  "com.motoristacontrole.app.debug",
-    "versionCode":  25,
-    "versionName":  "1.5.0",
-    "minSupportedVersionCode":  7,
-    "mandatory":  false,
-    "apkUrl":  "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.0/MeuTrampo-atualizado-v1.5.0-20261201-v25.apk",
-    "sha256":  "80A0305969DB8E2E7F67C62967BC20A7CA8A92A5B47A1AB2848CF95AD5A294FF",
-    "sizeBytes":  73036932,
-    "publishedAt":  "2026-12-01T14:02:57Z",
-    "notes":  [
-                  "Termômetro de Corrida opcional para Uber Motorista e 99 Motorista, com consentimento.",
-                  "Cards personalizáveis, alertas locais e leitura complementar por imagem.",
-                  "Histórico manual, estatísticas, mapa de calor e exportação CSV, Excel e PDF.",
-                  "Prints opcionais, diagnóstico local e orientações de privacidade.",
-                  "Tutorial de novidades, Guia Prático e verificações de identidade do APK."
-              ]
+    "app": "Meu Trampo",
+    "package": "com.motoristacontrole.app.debug",
+    "versionCode": 26,
+    "versionName": "1.5.1",
+    "minSupportedVersionCode": 7,
+    "mandatory": false,
+    "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.1/MeuTrampo-atualizado-v1.5.1-20261201-v26.apk",
+    "sha256": "4D5A9D0D1EB08F297284B064C24AC96A521123D6A4DAF9FC2701C88A357A8E0A",
+    "sizeBytes": 72980525,
+    "publishedAt": "2026-12-01T19:25:34Z",
+    "notes": [
+        "Cards do Termômetro com atualização e posicionamento mais estáveis.",
+        "Campos de tempo Embarque, Viagem e Total no card.",
+        "Faixas de classificação ajustáveis: limite do vermelho e início do verde.",
+        "Campos de tempo e faixas ficam salvos nas preferências do aparelho.",
+        "Tutorial de novidades atualizado."
+    ]
 }
