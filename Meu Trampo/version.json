@@ -1,19 +1,19 @@
-{
-  "app": "Meu Trampo",
-  "package": "com.motoristacontrole.app.debug",
-  "versionCode": 30,
-  "versionName": "1.5.3.C",
-  "minSupportedVersionCode": 7,
-  "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.3.C/MeuTrampo-atualizado-v1.5.3.C-20261202-v30.apk",
-  "sha256": "F711F81C2B7453CCBD82BD85E8A0A3DCD8A4CE00C93D7D8AAA2C836202008CF5",
-  "sizeBytes": 73127989,
-  "publishedAt": "2026-12-02T00:00:00Z",
-  "notes": [
-    "Corrige travamento e lentidao ao abrir a Uber e ao arrastar o flutuante.",
-    "Card unico estavel; nao reaparece varias vezes; toque no card fecha.",
-    "Notificacao limpa, silenciosa, nao re-alerta; 3 opcoes de maps: embarque, destino, rota total.",
-    "Leitura de Corrida exclusiva e Prioridade/Uber Priority reforcada.",
-    "Mantem todo o conteudo da 1.5.3."
-  ]
+﻿{
+    "app":  "Meu Trampo",
+    "package":  "com.motoristacontrole.app.debug",
+    "versionCode":  30,
+    "versionName":  "1.5.3.C",
+    "minSupportedVersionCode":  7,
+    "mandatory":  false,
+    "apkUrl":  "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.3.C/MeuTrampo-atualizado-v1.5.3.C-20261202-v30.apk",
+    "sha256":  "D2F3918F92055DA2FB6726FCFD368A393292E91CA1D037246D8FCA1699BF7831",
+    "sizeBytes":  73520282,
+    "publishedAt":  "2026-12-02T00:00:00Z",
+    "notes":  [
+                  "Corrige travamento e lentidao ao abrir a Uber e ao arrastar o flutuante.",
+                  "Card unico estavel; nao reaparece varias vezes; toque no card fecha.",
+                  "Notificacao limpa, silenciosa, nao re-alerta; 3 opcoes de maps: embarque, destino, rota total.",
+                  "Leitura de Corrida exclusiva e Prioridade/Uber Priority reforcada.",
+                  "Mantem todo o conteudo da 1.5.3."
+              ]
 }
