@@ -1,21 +1,17 @@
 {
-    "app": "Meu Trampo",
-    "package": "com.motoristacontrole.app.debug",
-    "versionCode": 28,
-    "versionName": "1.5.3",
-    "minSupportedVersionCode": 7,
-    "mandatory": false,
-    "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.3/MeuTrampo-atualizado-v1.5.3-20261201-v28.apk",
-    "sha256": "A9CF46951EEAF7D34C42DB1ABB06257BC50A1E4E4ABBDADA4E5101964FF9E390",
-    "sizeBytes": 73278512,
-    "publishedAt": "2026-12-02T01:45:13Z",
-    "notes": [
-        "Custos no Termômetro: escolha quais custos entram no lucro estimado, com todos ativos por padrão.",
-        "Um card por vez: a oferta nova substitui a anterior e o toque no corpo dispensa sem reexibir.",
-        "Card moderno mais estreito, ordem Ida, Corrida e Total, e ícone da 99 em amarelo.",
-        "Configurações da Uber e da 99 em listas expansíveis, com critérios Ruim/Bom por aplicativo.",
-        "Menu flutuante: o nome Termômetro abre a tela e a flag ON/OFF liga ou desliga a leitura.",
-        "Duas notificações fixas na central, uma da Uber e uma da 99, com locais e toque abrindo o histórico filtrado.",
-        "Letras maiores nos avisos aos passageiros, tutorial e Guia Prático atualizados."
-    ]
+  "app": "Meu Trampo",
+  "package": "com.motoristacontrole.app.debug",
+  "versionCode": 29,
+  "versionName": "1.5.3B",
+  "minSupportedVersionCode": 7,
+  "mandatory": false,
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.3B/MeuTrampo-atualizado-v1.5.3B-20261202-v29.apk",
+  "sha256": "E0C0CDB721D894216383ABDFE7854DE2E5BECADBCD6277E63B3BCD4B288B463E",
+  "sizeBytes": 73912329,
+  "publishedAt": "2026-12-02T00:00:00Z",
+  "notes": [
+    "Correções de estabilidade no serviço de acessibilidade, card flutuante, notificações e voz.",
+    "Corrige fechamento ao ativar acessibilidade, ao abrir a Uber e erro fatal ao tocar uma oferta.",
+    "Mantém todo o conteúdo da versão 1.5.3."
+  ]
 }
