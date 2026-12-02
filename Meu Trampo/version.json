@@ -1,17 +1,19 @@
 {
   "app": "Meu Trampo",
   "package": "com.motoristacontrole.app.debug",
-  "versionCode": 29,
-  "versionName": "1.5.3B",
+  "versionCode": 30,
+  "versionName": "1.5.3.C",
   "minSupportedVersionCode": 7,
   "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.3B/MeuTrampo-atualizado-v1.5.3B-20261202-v29.apk",
-  "sha256": "F4BBBCCFF2BED1D98A882EA5B180C3E894E50739BE188821D1F47C7485495C9D",
-  "sizeBytes": 73127985,
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.3.C/MeuTrampo-atualizado-v1.5.3.C-20261202-v30.apk",
+  "sha256": "F711F81C2B7453CCBD82BD85E8A0A3DCD8A4CE00C93D7D8AAA2C836202008CF5",
+  "sizeBytes": 73127989,
   "publishedAt": "2026-12-02T00:00:00Z",
   "notes": [
-    "Correções de estabilidade no serviço de acessibilidade, card flutuante, notificações e voz.",
-    "Corrige fechamento ao ativar acessibilidade, ao abrir a Uber e erro fatal ao tocar uma oferta.",
-    "Mantém todo o conteúdo da versão 1.5.3."
+    "Corrige travamento e lentidao ao abrir a Uber e ao arrastar o flutuante.",
+    "Card unico estavel; nao reaparece varias vezes; toque no card fecha.",
+    "Notificacao limpa, silenciosa, nao re-alerta; 3 opcoes de maps: embarque, destino, rota total.",
+    "Leitura de Corrida exclusiva e Prioridade/Uber Priority reforcada.",
+    "Mantem todo o conteudo da 1.5.3."
   ]
 }
