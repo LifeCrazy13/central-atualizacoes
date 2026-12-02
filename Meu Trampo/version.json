@@ -6,8 +6,8 @@
   "minSupportedVersionCode": 7,
   "mandatory": false,
   "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.3B/MeuTrampo-atualizado-v1.5.3B-20261202-v29.apk",
-  "sha256": "E0C0CDB721D894216383ABDFE7854DE2E5BECADBCD6277E63B3BCD4B288B463E",
-  "sizeBytes": 73912329,
+  "sha256": "F4BBBCCFF2BED1D98A882EA5B180C3E894E50739BE188821D1F47C7485495C9D",
+  "sizeBytes": 73127985,
   "publishedAt": "2026-12-02T00:00:00Z",
   "notes": [
     "Correções de estabilidade no serviço de acessibilidade, card flutuante, notificações e voz.",
