@@ -1,20 +1,21 @@
 {
     "app": "Meu Trampo",
     "package": "com.motoristacontrole.app.debug",
-    "versionCode": 27,
-    "versionName": "1.5.2",
+    "versionCode": 28,
+    "versionName": "1.5.3",
     "minSupportedVersionCode": 7,
     "mandatory": false,
-    "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.2/MeuTrampo-atualizado-v1.5.2-20261201-v27.apk",
-    "sha256": "472447F234CB75E12FEBFE57109BA136EE4911B2DF0AAE6BFCA49759B3D64A0B",
-    "sizeBytes": 73095217,
-    "publishedAt": "2026-12-01T23:58:00Z",
+    "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.3/MeuTrampo-atualizado-v1.5.3-20261201-v28.apk",
+    "sha256": "1D5DCC58D3147016475112B784BAEFBCA6629B5104ADE78952D52DDACEC7E301",
+    "sizeBytes": 73111601,
+    "publishedAt": "2026-12-02T01:27:41Z",
     "notes": [
-        "Reforma completa do Termômetro: critérios por aplicativo com faixa intermediária e cálculo pelos seus custos.",
-        "Card flutuante com três modelos (colorido, branco e moderno) e prévia sem gravar histórico.",
-        "Notificações separadas por aplicativo (Uber e 99) com aviso, cooldown e texto com ganhos e nota.",
-        "Nova tela de Histórico de Chamadas com calendário semanal, resumo do dia, lucros, rotas e endereços.",
-        "Laboratório com ofertas simuladas dos três modelos, leitura incompleta e duas ofertas simultâneas.",
-        "Rotina inicia o Termômetro por padrão; tutorial e guia prático atualizados."
+        "Custos no Termômetro: escolha quais custos entram no lucro estimado, com todos ativos por padrão.",
+        "Um card por vez: a oferta nova substitui a anterior e o toque no corpo dispensa sem reexibir.",
+        "Card moderno mais estreito, ordem Ida, Corrida e Total, e ícone da 99 em amarelo.",
+        "Configurações da Uber e da 99 em listas expansíveis, com critérios Ruim/Bom por aplicativo.",
+        "Menu flutuante: o nome Termômetro abre a tela e a flag ON/OFF liga ou desliga a leitura.",
+        "Duas notificações fixas na central, uma da Uber e uma da 99, com locais e toque abrindo o histórico filtrado.",
+        "Letras maiores nos avisos aos passageiros, tutorial e Guia Prático atualizados."
     ]
 }
