@@ -1,19 +1,19 @@
 {
-    "app":  "Meu Trampo",
-    "package":  "com.motoristacontrole.app.debug",
-    "versionCode":  31,
-    "versionName":  "1.5.3.D",
-    "minSupportedVersionCode":  7,
-    "mandatory":  false,
-    "apkUrl":  "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.3.D/MeuTrampo-atualizado-v1.5.3.D-20261202-v31.apk",
-    "sha256":  "AC6AA4863D7D159F223E4001607C0239D9489CD55A2BEFF333A1095E69D3567D",
-    "sizeBytes":  73652921,
-    "publishedAt":  "2026-12-03T00:14:26Z",
-    "notes":  [
-                  "Releitura de ofertas incompletas e tratamento conservador de tempos suspeitos; confira a oferta original.",
-                  "Reconhecimento ampliado de UberX Reservar, UberX Exclusivo e Envios Carro; aviso de paradas informadas.",
-                  "Card Moderno com valor, métricas, custo, lucro e trechos; configurações preservadas.",
-                  "Notificações locais com endereços, Street View e rotas sob toque, quando disponíveis.",
-                  "Estabilidade revisada; leitura e aparência ainda precisam de validação em aparelho."
-              ]
+  "app": "Meu Trampo",
+  "package": "com.motoristacontrole.app.debug",
+  "versionCode": 32,
+  "versionName": "1.5.3.E",
+  "minSupportedVersionCode": 7,
+  "mandatory": false,
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.3.E/MeuTrampo-atualizado-v1.5.3.E-20261202-v32.apk",
+  "sha256": "2D7CC885A5D1C18B2D435E62DA261B590A83E9A705E44A341CAD06B12A024095",
+  "sizeBytes": 73164099,
+  "publishedAt": "2026-12-03T01:32:47Z",
+  "notes": [
+    "Embarque e Corrida tentam abrir o Street View; Viagem total abre a rota pelo embarque até o destino.",
+    "A notificação mais recente substitui a anterior de cada aplicativo, preservando o histórico.",
+    "Card menor com posição compartilhada, custo e lucro; resultados dependem dos dados e preferências.",
+    "Ativação exige acessibilidade conectada; leitura e verificação de atualizações foram revisadas.",
+    "Confira a oferta original: reconhecimento, mapas e aparência ainda precisam de validação em aparelho."
+  ]
 }
