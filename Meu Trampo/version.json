@@ -1,19 +1,19 @@
-﻿{
-  "app": "Meu Trampo",
-  "package": "com.motoristacontrole.app.debug",
-  "versionCode": 30,
-  "versionName": "1.5.3.C",
-  "minSupportedVersionCode": 7,
-  "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.3.C/MeuTrampo-atualizado-v1.5.3.C-20261202-v30.apk",
-  "sha256": "D2F3918F92055DA2FB6726FCFD368A393292E91CA1D037246D8FCA1699BF7831",
-  "sizeBytes": 73520282,
-  "publishedAt": "2026-12-02T00:00:00Z",
-  "notes": [
-    "Corrige travamento e lentidão ao abrir a Uber e ao arrastar o flutuante.",
-    "Card único estável; não reaparece várias vezes; toque no card fecha.",
-    "Notificação limpa, silenciosa, não re-alerta; 3 opções de maps: embarque, destino, rota total.",
-    "Leitura de Corrida exclusiva e Prioridade/Uber Priority reforçada.",
-    "Mantém todo o conteúdo da 1.5.3."
-  ]
+{
+    "app":  "Meu Trampo",
+    "package":  "com.motoristacontrole.app.debug",
+    "versionCode":  31,
+    "versionName":  "1.5.3.D",
+    "minSupportedVersionCode":  7,
+    "mandatory":  false,
+    "apkUrl":  "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.3.D/MeuTrampo-atualizado-v1.5.3.D-20261202-v31.apk",
+    "sha256":  "AC6AA4863D7D159F223E4001607C0239D9489CD55A2BEFF333A1095E69D3567D",
+    "sizeBytes":  73652921,
+    "publishedAt":  "2026-12-03T00:14:26Z",
+    "notes":  [
+                  "Releitura de ofertas incompletas e tratamento conservador de tempos suspeitos; confira a oferta original.",
+                  "Reconhecimento ampliado de UberX Reservar, UberX Exclusivo e Envios Carro; aviso de paradas informadas.",
+                  "Card Moderno com valor, métricas, custo, lucro e trechos; configurações preservadas.",
+                  "Notificações locais com endereços, Street View e rotas sob toque, quando disponíveis.",
+                  "Estabilidade revisada; leitura e aparência ainda precisam de validação em aparelho."
+              ]
 }
