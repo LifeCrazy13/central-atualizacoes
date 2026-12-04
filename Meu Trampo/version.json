@@ -1,19 +1,19 @@
-{
+﻿{
   "app": "Meu Trampo",
   "package": "com.motoristacontrole.app.debug",
-  "versionCode": 32,
-  "versionName": "1.5.3.E",
-  "minSupportedVersionCode": 7,
+  "versionCode": 35,
+  "versionName": "1.5.4.C",
+  "minSupportedVersionCode": 34,
   "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.3.E/MeuTrampo-atualizado-v1.5.3.E-20261202-v32.apk",
-  "sha256": "2D7CC885A5D1C18B2D435E62DA261B590A83E9A705E44A341CAD06B12A024095",
-  "sizeBytes": 73164099,
-  "publishedAt": "2026-12-03T01:32:47Z",
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.4.C/MeuTrampo-atualizado-v1.5.4.C-20261203-v35.apk",
+  "sha256": "4E1019BA4074BDF0FE7311084314B3003EBCE79B3B5A3069AE87B5E7E9BC042D",
+  "sizeBytes": 73410399,
+  "publishedAt": "2026-12-03T21:30:59Z",
   "notes": [
-    "Embarque e Corrida tentam abrir o Street View; Viagem total abre a rota pelo embarque até o destino.",
-    "A notificação mais recente substitui a anterior de cada aplicativo, preservando o histórico.",
-    "Card menor com posição compartilhada, custo e lucro; resultados dependem dos dados e preferências.",
-    "Ativação exige acessibilidade conectada; leitura e verificação de atualizações foram revisadas.",
-    "Confira a oferta original: reconhecimento, mapas e aparência ainda precisam de validação em aparelho."
+    "Botão Ler entre o olho de privacidade e o áudio no painel da rotina.",
+    "Leitura manual com janela ativa, tentativas limitadas e coleta privada de evidências com feedback.",
+    "Notificações com custo e lucro em valor e percentual; faixas visuais ajustáveis.",
+    "Card menor com indicadores de custo e lucro.",
+    "Preparação para atualizar o total do dia pela leitura com aviso e desfazer quando o horário coincidir; divergência não atualiza."
   ]
 }
