@@ -6,9 +6,9 @@
     "minSupportedVersionCode":  7,
     "mandatory":  false,
     "apkUrl":  "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.4.F/MeuTrampo-atualizado-v1.5.4.F-20261207-v38.apk",
-    "sha256":  "C2900424861F2D39B6F493552DE116C9F771FA6867DD8B8F89F3342E669EBA48",
+    "sha256":  "F3C078796C9935EC761E178F485895298C8A8DD9454D4B63071A178419B7B59C",
     "sizeBytes":  74533969,
-    "publishedAt":  "2026-12-07T14:52:41Z",
+    "publishedAt":  "2026-12-07T15:01:28Z",
     "notes":  [
                   "Leitura de ganhos do dia com valor no centro da tela, varios formatos, origem Uber x 99 verificada e periodo de hoje.",
                   "Toda leitura OCR e leitura forcada e observada; pergunta antes de lancar; cria pela diferenca sem duplicar; nao sobrepoe sem confirmacao.",
