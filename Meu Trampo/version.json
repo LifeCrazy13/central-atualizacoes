@@ -1,18 +1,17 @@
 ﻿{
-  "app": "Meu Trampo",
-  "package": "com.motoristacontrole.app.debug",
-  "versionCode": 36,
-  "versionName": "1.5.4.D",
-  "minSupportedVersionCode": 34,
-  "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.4.D/MeuTrampo-atualizado-v1.5.4.D-20261204-v36.apk",
-  "sha256": "00145E8C37314165862972E419AA5DC5E48697863D579D1586BA237853DF114F",
-  "sizeBytes": 73475935,
-  "publishedAt": "2026-12-04T19:13:42Z",
-  "notes": [
-    "Retirada da trava de oito segundos na captura: a vaga lógica pode ser liberada na troca de janela, retorno antigo isolado por token, até quatro operações abandonadas e detecção de ausência de callback com 30 s sem encerrar imagem em análise.",
-    "Correções encerradas na fonte: interface de captura manual sem corpo interno inválido, fallback de consentimento do Laboratório restaurado, decisão de substituição de ganhos testada.",
-    "Leitura Uber/99: tentativa manual específica para pagamento em dinheiro na 99; proteção contra cabeçalhos de telas sem oferta. Cada toque em Ler registra evidência com consentimento, sem prometer captura bloqueada.",
-    "Ganhos: atualização só é proposta quando o total lido é maior que o já registrado; confirmação substitui o total, não soma novamente. Em origem ou valor ambíguo, nada é registrado por suposição."
-  ]
+    "app":  "Meu Trampo",
+    "package":  "com.motoristacontrole.app.debug",
+    "versionCode":  37,
+    "versionName":  "1.5.4.E",
+    "minSupportedVersionCode":  7,
+    "mandatory":  false,
+    "apkUrl":  "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.4.E/MeuTrampo-atualizado-v1.5.4.E-20261206-v37.apk",
+    "sha256":  "E5FE36CCE51B31F7CACFC47B37773A37A0874ED235FA943F9D31379B8B618251",
+    "sizeBytes":  73492351,
+    "publishedAt":  "2026-12-07T01:30:04Z",
+    "notes":  [
+                  "Correcao critica na leitura do Termometro: reset de captura, MAX_UNRETURNED/TTL, orcamento de notificacao ampliado, sobrescrita da oferta anterior e rota mais estavel.",
+                  "Ganhos confirmados: push perguntando antes de criar lancamento; cria pela diferenca sem duplicar; auditoria; opt-in; observacao-only padrao.",
+                  "Sem validacao em aparelho nesta rodada."
+              ]
 }
