@@ -1,19 +1,20 @@
 {
     "app":  "Meu Trampo",
     "package":  "com.motoristacontrole.app.debug",
-    "versionCode":  38,
-    "versionName":  "1.5.4.F",
+    "versionCode":  39,
+    "versionName":  "1.5.4.G",
     "minSupportedVersionCode":  7,
     "mandatory":  false,
-    "apkUrl":  "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.4.F/MeuTrampo-atualizado-v1.5.4.F-20261207-v38.apk",
-    "sha256":  "F3C078796C9935EC761E178F485895298C8A8DD9454D4B63071A178419B7B59C",
-    "sizeBytes":  74533969,
-    "publishedAt":  "2026-12-07T15:01:28Z",
+    "apkUrl":  "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.4.G/MeuTrampo-atualizado-v1.5.4.G-20261207-v39.apk",
+    "sha256":  "ACD942BE8BE687F86BD1B663BB544E338CE8E059492F4184A5D5160ABDB9B980",
+    "sizeBytes":  73558083,
+    "publishedAt":  "2026-12-07T16:28:00Z",
     "notes":  [
-                  "Leitura de ganhos do dia com valor no centro da tela, varios formatos, origem Uber x 99 verificada e periodo de hoje.",
-                  "Toda leitura OCR e leitura forcada e observada; pergunta antes de lancar; cria pela diferenca sem duplicar; nao sobrepoe sem confirmacao.",
-                  "Print de outro dia e origem ambigua recusados; timeout de OCR de 20s.",
-                  "Card flutuante: previa fiel, cores por perna, regra km/min, contraste, lista expandida.",
-                  "Laboratorio MT reorganizado: exportar logs e falhas; lote em varias plataformas; registro tecnico de leituras forcadas; nada extra."
+                  "Overlays flutuantes da Uber/99 sobre Waze, Maps e tela inicial.",
+                  "Prints de corrida abertos na Galeria/Google Fotos e Galeria de fabricantes.",
+                  "99 alternativa: com.taxis99.driver, com.didi.brazil.driver, com.didi.global.driver.",
+                  "Pacotes Galeria; OCR; fonte Uber/99; print sem processar.",
+                  "Leitura mais rapida; corridas consecutivas; captura destravada; card sem pisca.",
+                  "Publicacao progressiva; diagnostico de motivo; protecoes de privacidade."
               ]
 }
