@@ -1,19 +1,18 @@
 {
-    "app": "Meu Trampo",
-    "package": "com.motoristacontrole.app.debug",
-    "versionCode": 41,
-    "versionName": "1.5.5.A",
-    "minSupportedVersionCode": 7,
-    "mandatory": false,
-    "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.5.A/MeuTrampo-atualizado-v1.5.5.A-20261208-v41.apk",
-    "sha256": "4BB90B41DDDD8340DA9EC0196C6AA84004C0C12641E4CFD9B458BFBCBC6E3B3E",
-    "sizeBytes": 74017471,
-    "publishedAt": "2026-12-08T08:58:16Z",
-    "notes": [
-        "Proteção contra o fatal error relatado após treinar/ler: falha de OCR, imagem liberada ou falta de memória vira aviso na tela em vez de fechar o app (causa não reproduzida; segue como hipótese registrada).",
-        "Treinador visual: campos Valor do dia / Ganhos, Nota do Passageiro e Nº de Corridas para Uber e 99, e confirmação com origem, campo, região e texto antes de salvar a regra.",
-        "Notificação de ganhos com o número à vista: valor no título e, no texto, registrado, valor lido e diferença, com Sim, atualizar e Não, agora não.",
-        "Confirmar grava o total lido do dia, de modo que só a diferença entra no saldo, nunca reduz lançamento manual e guarda a hora da confirmação.",
-        "Validação local: 422 testes, 0 falhas, 2 ignorados. Sem validação em aparelho real; confira a oferta original."
-    ]
+  "app": "Meu Trampo",
+  "package": "com.motoristacontrole.app.debug",
+  "versionCode": 42,
+  "versionName": "1.5.5.B",
+  "minSupportedVersionCode": 7,
+  "mandatory": false,
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.5.B/MeuTrampo-atualizado-v1.5.5.B-20261208-v42.apk",
+  "sha256": "9C1ACE681CFE1F7962EF523E13A512232593412824B1B3FA273B7CCA9849B983",
+  "sizeBytes": 73640015,
+  "publishedAt": "2026-12-08T12:11:04Z",
+  "notes": [
+    "Leitura escolhe o total do dia, nao o preco dinamico do mapa (valor com +)",
+    "Tela de ganhos sem data e assumida como de hoje, com aviso para confirmar",
+    "Cada confirmacao grava so a diferenca com a hora: linha do tempo do dia",
+    "Tarifa treinada vira um valor limpo; OCR com 6 s de resposta"
+  ]
 }
