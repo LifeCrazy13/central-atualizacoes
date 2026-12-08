@@ -1,20 +1,20 @@
 {
     "app":  "Meu Trampo",
     "package":  "com.motoristacontrole.app.debug",
-    "versionCode":  39,
-    "versionName":  "1.5.4.G",
+    "versionCode":  40,
+    "versionName":  "1.5.5",
     "minSupportedVersionCode":  7,
     "mandatory":  false,
-    "apkUrl":  "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.4.G/MeuTrampo-atualizado-v1.5.4.G-20261207-v39.apk",
-    "sha256":  "ACD942BE8BE687F86BD1B663BB544E338CE8E059492F4184A5D5160ABDB9B980",
-    "sizeBytes":  73558083,
-    "publishedAt":  "2026-12-07T16:28:00Z",
+    "apkUrl":  "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.5/MeuTrampo-atualizado-v1.5.5-20261207-v40.apk",
+    "sha256":  "3F5CDECFA39306CCB8EC5FB1561F9284B088AD7398C638DC27CB8380D63B0CDE",
+    "sizeBytes":  73623627,
+    "publishedAt":  "2026-12-08T00:16:36Z",
     "notes":  [
-                  "Overlays flutuantes da Uber/99 sobre Waze, Maps e tela inicial.",
-                  "Prints de corrida abertos na Galeria/Google Fotos e Galeria de fabricantes.",
-                  "99 alternativa: com.taxis99.driver, com.didi.brazil.driver, com.didi.global.driver.",
-                  "Pacotes Galeria; OCR; fonte Uber/99; print sem processar.",
-                  "Leitura mais rapida; corridas consecutivas; captura destravada; card sem pisca.",
-                  "Publicacao progressiva; diagnostico de motivo; protecoes de privacidade."
+                  "Ofertas Uber/99 completas são promovidas quando campos essenciais estão preenchidos e não há tela bloqueada/privada; âncora ou botão secundário não impede COMPLETE.",
+                  "Laboratório: Treinador visual de prints com região marcada, campo, origem, OCR recortado, regras locais, teste e exclusão.",
+                  "Regras treinadas podem reforçar leitura no Laboratório e no fluxo ao vivo, recortando novamente a região na imagem atual.",
+                  "Início de reprodução pode acionar varredura/OCR imediata quando fora da Uber/99; leitura por imagem e permissões continuam necessárias.",
+                  "Notificações Uber/99 com valor + km/min podem abrir card em segundo plano; não grava receita nem inventa campos.",
+                  "Validação local: 419 testes, 0 falhas, 2 ignorados. Sem validação em aparelho real; confira a oferta original."
               ]
 }
