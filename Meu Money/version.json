@@ -1,15 +1,15 @@
 {
     "app":  "Meu Money",
     "package":  "br.com.casanilza.casa_nilza_wagner",
-    "versionCode":  18,
-    "versionName":  "1.4.0",
+    "versionCode":  19,
+    "versionName":  "1.4.1",
     "minSupportedVersionCode":  17,
     "mandatory":  false,
-    "apkUrl":  "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-money-v1.4.0/MeuMoney-1.4.0.apk",
-    "sha256":  "b22c4f7fb3ad06163afdbb29b8833bde0e95ecc195c88ed0d27c20d1b1e3ad87",
+    "apkUrl":  "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-money-v1.4.1/MeuMoney-1.4.1.apk",
+    "sha256":  "d03f945a29212957ba5474c01e35057e4e1e68a5b5b76b6ed0c76a173c42fe99",
     "sizeBytes":  66890463,
-    "publishedAt":  "2026-12-07T23:03:18Z",
+    "publishedAt":  "2026-12-08T01:10:17Z",
     "notes":  [
-                  "Resumo completo do mes no Dashboard; cabecalho compacto; explicacao da projecao; saldo com acesso evidente; componente semanal otimizado; acertos corrigidos no saldo individual; acertos no inicio do fechamento; detalhamento por pessoa; filtros de pagamentos por categoria, forma, pessoa e periodo; lembretes da agenda 20h na vespera e 8h no dia; tutorial e guia pratico atualizados."
+                  "Corrige o aviso automatico de nova versao; tutorial nao se repete em correcoes de versao."
               ]
 }
