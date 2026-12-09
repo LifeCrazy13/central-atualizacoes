@@ -1,18 +1,23 @@
 {
   "app": "Meu Trampo",
   "package": "com.motoristacontrole.app.debug",
-  "versionCode": 42,
-  "versionName": "1.5.5.B",
-  "minSupportedVersionCode": 7,
+  "versionCode": 43,
+  "versionName": "1.5.6.A",
+  "minSupportedVersionCode": 42,
   "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.5.B/MeuTrampo-atualizado-v1.5.5.B-20261208-v42.apk",
-  "sha256": "9C1ACE681CFE1F7962EF523E13A512232593412824B1B3FA273B7CCA9849B983",
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.6.A/app-debug.apk",
+  "sha256": "4E3D430CE536DA848333CA967628A655C6E4185F281D75AF659C9349444760D9",
   "sizeBytes": 73640015,
-  "publishedAt": "2026-12-08T12:11:04Z",
+  "publishedAt": "2026-12-09T18:56:00Z",
   "notes": [
-    "Leitura escolhe o total do dia, nao o preco dinamico do mapa (valor com +)",
-    "Tela de ganhos sem data e assumida como de hoje, com aviso para confirmar",
-    "Cada confirmacao grava so a diferenca com a hora: linha do tempo do dia",
-    "Tarifa treinada vira um valor limpo; OCR com 6 s de resposta"
+    "Leitura mais rápida: 1 OCR por captura (antes 40 OCRs sequenciais)",
+    "ANR corrigida: IPC fora da main thread (HandlerThread)",
+    "Plano A: pílula 99 detectada no mapa (só sem corrida)",
+    "Sem Toast: feedbacks de ganhos agora só log",
+    "Não descarta valor: só pergunta com valor maior que recusado",
+    "Card amarelo: 2,5s em leitura incompleta",
+    "Recuperação serviço: watchdog a cada 15 min",
+    "Botão Ler tenta novamente após timeout",
+    "Limpar logs: apaga apenas registros técnicos"
   ]
 }
