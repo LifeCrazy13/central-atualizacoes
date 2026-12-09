@@ -5,9 +5,9 @@
   "versionName": "1.5.6.A",
   "minSupportedVersionCode": 42,
   "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.6.A/app-debug.apk",
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.6.A/meutramo-apk.apk",
   "sha256": "4E3D430CE536DA848333CA967628A655C6E4185F281D75AF659C9349444760D9",
-  "sizeBytes": 73640015,
+  "sizeBytes": 73689167,
   "publishedAt": "2026-12-09T18:56:00Z",
   "notes": [
     "Leitura mais rápida: 1 OCR por captura (antes 40 OCRs sequenciais)",
