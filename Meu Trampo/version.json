@@ -1,23 +1,21 @@
 {
   "app": "Meu Trampo",
   "package": "com.motoristacontrole.app.debug",
-  "versionCode": 43,
-  "versionName": "1.5.6.A",
+  "versionCode": 44,
+  "versionName": "1.5.6.B",
   "minSupportedVersionCode": 42,
   "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.6.A/meutramo-apk.apk",
-  "sha256": "4E3D430CE536DA848333CA967628A655C6E4185F281D75AF659C9349444760D9",
-  "sizeBytes": 73689167,
-  "publishedAt": "2026-12-09T21:57:22Z",
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.6.B/meutramo-apk.apk",
+  "sha256": "125176B45EA593B53900104085368E9B1D8E90F6B790043230B4447A1C12E185",
+  "sizeBytes": 73754707,
+  "publishedAt": "2026-12-10T22:46:37Z",
   "notes": [
-    "Leitura mais rápida: 1 OCR por captura (antes 40 OCRs sequenciais)",
-    "ANR corrigida: IPC fora da main thread (HandlerThread)",
-    "Plano A: pílula 99 detectada no mapa (só sem corrida)",
-    "Sem Toast: feedbacks de ganhos agora só log",
-    "Não descarta valor: só pergunta com valor maior que recusado",
-    "Card amarelo: 2,5s em leitura incompleta",
-    "Recuperação serviço: watchdog a cada 15 min",
-    "Botão Ler tenta novamente após timeout",
-    "Limpar logs: apaga apenas registros técnicos"
+    "Ganho ou saldo do dia não vira mais card de corrida",
+    "Valor sem vírgula corrigido: 1780 volta a ser R$ 17,80",
+    "Chamada nova lida mesmo com corrida da Uber em curso",
+    "Tela bloqueada: captura espera a tela ligar e relê ao desbloquear",
+    "Bolha preta da Uber não vira mais oferta da 99 (falso UBER)",
+    "Leitura forçada conclui com card neon",
+    "Registros técnicos: falhas repetidas agrupadas e tokens guardados"
   ]
 }
