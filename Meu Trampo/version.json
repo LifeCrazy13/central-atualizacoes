@@ -1,22 +1,20 @@
 {
   "app": "Meu Trampo",
   "package": "com.motoristacontrole.app.debug",
-  "versionCode": 45,
-  "versionName": "1.5.6.C",
+  "versionCode": 46,
+  "versionName": "1.5.7",
   "minSupportedVersionCode": 42,
   "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.6.C/meutramo-apk.apk",
-  "sha256": "60ADBCEEB4721057796039D1984FECE7C86AF6B040A7852F6F80A92107A20890",
-  "sizeBytes": 73754707,
-  "publishedAt": "2026-12-11T09:44:44Z",
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.7/MeuTrampo-atualizado-v1.5.7-20261211-v46.apk",
+  "sha256": "0C209C071DDD561C360DA768E17CF5BA9A065C361FEDB831C36E0BE9EF37F6D2",
+  "sizeBytes": 73902159,
+  "publishedAt": "2026-12-11T21:21:20Z",
   "notes": [
-    "Valor da 99 lido mesmo acima de Perfil Premium ou Solicitações (caso R$ 76,80)",
-    "Cabeçalho Pgto. no app não depende mais da nota do passageiro",
-    "Um trecho da print já aparece no card (embarque sem destino zerado)",
-    "Mesma print da Galeria pode ser relida após 1 minuto",
-    "Regiões já lidas não refazem OCR a cada leitura: leitura mais leve",
-    "Teste de tela no Laboratório mostra etapas com hora e diagnóstico",
-    "Logs de descarte do card para diagnosticar o card invisível",
-    "Banner 10 ganham R$500 da 99 não vira valor da corrida"
+    "Resumos semanais em Resultados e Metas, com faturamento, despesas, saldo e meta.",
+    "Termômetro da semana, explicações em áudio na Home e relatório para revisar e compartilhar.",
+    "Agrupamento visual de algumas confirmações por plataforma e dia, sem alterar os lançamentos.",
+    "Estatísticas separam resultados registrados de ofertas observadas; horários são de identificação.",
+    "Ajustes nos modelos branco e colorido e tentativas mais cuidadosas de leitura de ofertas e prints.",
+    "A leitura dos prints reais e chamadas ao vivo ainda não foi validada; confira sempre a oferta original."
   ]
 }
