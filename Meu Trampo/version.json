@@ -1,22 +1,22 @@
 {
-    "app":  "Meu Trampo",
-    "package":  "com.motoristacontrole.app.debug",
-    "versionCode":  45,
-    "versionName":  "1.5.6.C",
-    "minSupportedVersionCode":  42,
-    "mandatory":  false,
-    "apkUrl":  "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.6.C/meutramo-apk.apk",
-    "sha256":  "60ADBCEEB4721057796039D1984FECE7C86AF6B040A7852F6F80A92107A20890",
-    "sizeBytes":  73754707,
-    "publishedAt":  "2026-12-11T09:44:44Z",
-    "notes":  [
-                  "Valor da 99 lido mesmo acima de Perfil Premium ou Solicitações (caso R$ 76,80)",
-                  "Cabeçalho Pgto. no app não depende mais da nota do passageiro",
-                  "Um trecho da print já aparece no card (embarque sem destino zerado)",
-                  "Mesma print da Galeria pode ser relida após 1 minuto",
-                  "Regiões já lidas não refazem OCR a cada leitura: leitura mais leve",
-                  "Teste de tela no Laboratório mostra etapas com hora e diagnóstico",
-                  "Logs de descarte do card para diagnosticar o card invisível",
-                  "Banner 10 ganham R da 99 não vira valor da corrida"
-              ]
+  "app": "Meu Trampo",
+  "package": "com.motoristacontrole.app.debug",
+  "versionCode": 45,
+  "versionName": "1.5.6.C",
+  "minSupportedVersionCode": 42,
+  "mandatory": false,
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.6.C/meutramo-apk.apk",
+  "sha256": "60ADBCEEB4721057796039D1984FECE7C86AF6B040A7852F6F80A92107A20890",
+  "sizeBytes": 73754707,
+  "publishedAt": "2026-12-11T09:44:44Z",
+  "notes": [
+    "Valor da 99 lido mesmo acima de Perfil Premium ou Solicitações (caso R$ 76,80)",
+    "Cabeçalho Pgto. no app não depende mais da nota do passageiro",
+    "Um trecho da print já aparece no card (embarque sem destino zerado)",
+    "Mesma print da Galeria pode ser relida após 1 minuto",
+    "Regiões já lidas não refazem OCR a cada leitura: leitura mais leve",
+    "Teste de tela no Laboratório mostra etapas com hora e diagnóstico",
+    "Logs de descarte do card para diagnosticar o card invisível",
+    "Banner 10 ganham R$500 da 99 não vira valor da corrida"
+  ]
 }
