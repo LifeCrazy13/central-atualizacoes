@@ -1,20 +1,20 @@
 {
   "app": "Meu Trampo",
   "package": "com.motoristacontrole.app.debug",
-  "versionCode": 46,
-  "versionName": "1.5.7",
+  "versionCode": 47,
+  "versionName": "1.5.8",
   "minSupportedVersionCode": 42,
   "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.7/MeuTrampo-atualizado-v1.5.7-20261211-v46.apk",
-  "sha256": "0C209C071DDD561C360DA768E17CF5BA9A065C361FEDB831C36E0BE9EF37F6D2",
-  "sizeBytes": 73902159,
-  "publishedAt": "2026-12-11T21:21:20Z",
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.8/MeuTrampo-atualizado-v1.5.8-20261212-v47.apk",
+  "sha256": "DC87B50AFC9F2AB7887390E66297553A8A0669DEB35408D14A0EF0D6DFBFFD54",
+  "sizeBytes": 74003349,
+  "publishedAt": "2026-12-13T01:53:21Z",
   "notes": [
-    "Resumos semanais em Resultados e Metas, com faturamento, despesas, saldo e meta.",
-    "Termômetro da semana, explicações em áudio na Home e relatório para revisar e compartilhar.",
-    "Agrupamento visual de algumas confirmações por plataforma e dia, sem alterar os lançamentos.",
-    "Estatísticas separam resultados registrados de ofertas observadas; horários são de identificação.",
-    "Ajustes nos modelos branco e colorido e tentativas mais cuidadosas de leitura de ofertas e prints.",
-    "A leitura dos prints reais e chamadas ao vivo ainda não foi validada; confira sempre a oferta original."
+    "Planejador de Rotas: nova ferramenta em Ferramentas (abaixo do Termômetro)",
+    "Planeje viagens, calcule custos de combustível, pedágios e operacionais",
+    "5 categorias de veículo: carro, motocicleta, caminhão, ônibus, carro elétrico",
+    "Motor de cálculo financeiro com lucro operacional estimado",
+    "Tela de resultado com mapa, trechos, custos e valor sugerido",
+    "Tutorial atualizado com 3 novas etapas"
   ]
 }
