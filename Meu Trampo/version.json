@@ -1,21 +1,21 @@
 {
-  "app": "Meu Trampo",
-  "package": "com.motoristacontrole.app.debug",
-  "versionCode": 48,
-  "versionName": "1.5.8b",
-  "minSupportedVersionCode": 42,
-  "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.8b/MeuTrampo-atualizado-v1.5.8b-20261212-v48.apk",
-  "sha256": "B4281A59BB1E6FC6FB7296C3C70A0A2D99BE1C89FE4F673F28EF2E55FB5AC601",
-  "sizeBytes": 74118037,
-  "publishedAt": "2026-12-13T02:38:53Z",
-  "notes": [
-    "Planejador de Rotas revisado: todos os botoes funcionando",
-    "Sugestao de endereco ao digitar, localizacao atual, favoritos e Google Maps",
-    "Etapas editaveis: km, minutos e pedagio por trecho",
-    "Custo operacional por km e configuracoes financeiras completas",
-    "Horario de partida com agendamento e tema claro/escuro",
-    "Resultado com valores reais, horarios, indicadores e compartilhamento",
-    "493 testes automatizados aprovados"
-  ]
+    "app":  "Meu Trampo",
+    "package":  "com.motoristacontrole.app.debug",
+    "versionCode":  49,
+    "versionName":  "1.5.9",
+    "minSupportedVersionCode":  42,
+    "mandatory":  false,
+    "apkUrl":  "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.9/MeuTrampo-atualizado-v1.5.9-20261215-v49.apk",
+    "sha256":  "58DDD958132C621490F0AFB4C38F7D3656A95C627DD35D2D4CAE8312654831A5",
+    "sizeBytes":  74216337,
+    "publishedAt":  "2026-12-15T17:41:18Z",
+    "notes":  [
+                  "Roda de Ferramentas maior, com duas paginas: Principais (8) e Mais recursos (6)",
+                  "Menu editavel: subir, descer, mover de grupo e restaurar o padrao",
+                  "Tela de escolha de categoria: apenas Motorista por Aplicativo liberado",
+                  "Planejador de Rotas agora se chama Calcular Corrida Particular",
+                  "Fechamento Diario agora aparece como Calendario do Mes",
+                  "App abre em modo claro, mantendo o painel flutuante escuro",
+                  "498 testes automatizados aprovados"
+              ]
 }
