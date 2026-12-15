@@ -1,20 +1,21 @@
 {
   "app": "Meu Trampo",
   "package": "com.motoristacontrole.app.debug",
-  "versionCode": 50,
-  "versionName": "1.5.10",
+  "versionCode": 51,
+  "versionName": "1.5.11",
   "minSupportedVersionCode": 42,
   "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.10/MeuTrampo-atualizado-v1.5.10-20261218-v50.apk",
-  "sha256": "3D86692DFA2C26E6BF91FA9174F7B4E078D0FE362D55837A7BD4D0C2E46D1F1F",
-  "sizeBytes": 74216341,
-  "publishedAt": "2026-12-18T00:00:00Z",
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.11/MeuTrampo-atualizado-v1.5.11-20261215-v51.apk",
+  "sha256": "B806C7CB7666A5118954EA8603739C0D51BE032D6D9DF7D74E39C87023B05D9D",
+  "sizeBytes": 74249109,
+  "publishedAt": "2026-12-15T23:06:04Z",
   "notes": [
-    "Correcao da roleta de Ferramentas: icones e nomes dentro das fatias",
-    "Nova funcao de Corrida Particular: calculo automatico de rota via OSRM",
-    "Quando o motorista informa origem e destino, o app calcula distancia (km) e duracao (minutos) automaticamente",
-    "FallBack manual se a rede falhar: motorista digita KM/tempo",
-    "Build bem-sucedida, APK assinado com mesma chave das versoes anteriores",
-    "502 testes aprovados (498 anteriores + 4 novos de integracao OSRM)"
+    "Corrida Particular vira simulador: rota real automatica (OSRM) com distancia e duracao",
+    "Mapa da rota desenhado no proprio aplicativo, com origem e destino",
+    "Categorias de corrida (Pop, Moto, Comfort, Black, Particular) ajustando o preco fechado ao passageiro",
+    "Etapas A/B/C preenchidas automaticamente e recolhidas em Ajustar",
+    "Resumo da corrida compartilhavel em imagem PNG (somente o preco do passageiro)",
+    "Pedagio nao confirmado nao e tratado como zero",
+    "506 testes aprovados (8 novos: parser OSRM e precos por categoria)"
   ]
 }
