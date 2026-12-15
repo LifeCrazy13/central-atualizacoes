@@ -1,21 +1,20 @@
 {
-    "app":  "Meu Trampo",
-    "package":  "com.motoristacontrole.app.debug",
-    "versionCode":  49,
-    "versionName":  "1.5.9",
-    "minSupportedVersionCode":  42,
-    "mandatory":  false,
-    "apkUrl":  "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.9/MeuTrampo-atualizado-v1.5.9-20261215-v49.apk",
-    "sha256":  "58DDD958132C621490F0AFB4C38F7D3656A95C627DD35D2D4CAE8312654831A5",
-    "sizeBytes":  74216337,
-    "publishedAt":  "2026-12-15T17:41:18Z",
-    "notes":  [
-                  "Roda de Ferramentas maior, com duas paginas: Principais (8) e Mais recursos (6)",
-                  "Menu editavel: subir, descer, mover de grupo e restaurar o padrao",
-                  "Tela de escolha de categoria: apenas Motorista por Aplicativo liberado",
-                  "Planejador de Rotas agora se chama Calcular Corrida Particular",
-                  "Fechamento Diario agora aparece como Calendario do Mes",
-                  "App abre em modo claro, mantendo o painel flutuante escuro",
-                  "498 testes automatizados aprovados"
-              ]
+  "app": "Meu Trampo",
+  "package": "com.motoristacontrole.app.debug",
+  "versionCode": 50,
+  "versionName": "1.5.10",
+  "minSupportedVersionCode": 42,
+  "mandatory": false,
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.10/MeuTrampo-atualizado-v1.5.10-20261218-v50.apk",
+  "sha256": "3D86692DFA2C26E6BF91FA9174F7B4E078D0FE362D55837A7BD4D0C2E46D1F1F",
+  "sizeBytes": 74216341,
+  "publishedAt": "2026-12-18T00:00:00Z",
+  "notes": [
+    "Correcao da roleta de Ferramentas: icones e nomes dentro das fatias",
+    "Nova funcao de Corrida Particular: calculo automatico de rota via OSRM",
+    "Quando o motorista informa origem e destino, o app calcula distancia (km) e duracao (minutos) automaticamente",
+    "FallBack manual se a rede falhar: motorista digita KM/tempo",
+    "Build bem-sucedida, APK assinado com mesma chave das versoes anteriores",
+    "502 testes aprovados (498 anteriores + 4 novos de integracao OSRM)"
+  ]
 }
