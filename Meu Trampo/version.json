@@ -1,21 +1,22 @@
 {
   "app": "Meu Trampo",
   "package": "com.motoristacontrole.app.debug",
-  "versionCode": 53,
-  "versionName": "1.5.13",
+  "versionCode": 54,
+  "versionName": "1.5.14",
   "minSupportedVersionCode": 42,
   "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.13/MeuTrampo-atualizado-v1.5.13-20261216-v53.apk",
-  "sha256": "623F016B468D37DF6A4599B887F371D47112F07B0974BBE12938AAA1F960CB47",
-  "sizeBytes": 74281881,
-  "publishedAt": "2026-12-16T19:09:40Z",
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.14/MeuTrampo-atualizado-v1.5.14-20261216-v54.apk",
+  "sha256": "C135BF222AAC229F6F5A4BE6C1304C6ACF7367EC8994F7D7B1EC83AD52710C21",
+  "sizeBytes": 74363893,
+  "publishedAt": "2026-12-16T22:52:01Z",
   "notes": [
-    "Termometro: duracao quebrada em linhas e unida antes da leitura (1 h + e 29 min)",
-    "Termometro: tempo fisicamente impossivel e descartado; leitura fica incompleta em vez de errada",
-    "Termometro: tentativas de captura reiniciam quando a oferta muda",
-    "Termometro: categoria e palavra do bloqueio de privacidade no diagnostico, sem guardar texto",
-    "Termometro: marca explicita decide Uber/99; motivo registrado no log",
-    "Laboratorio: texto completo de cada diagnostico recente exibido",
-    "518 testes aprovados (DurationJoinTest e novos casos reais)"
+    "Ferramentas: botoes neon Sentinela (configuracoes restritas) e Termometro (acessibilidade) com guia",
+    "Termometro: captura da tela inteira como fallback para pop-up sobreposto",
+    "Termometro: vigia de desconexao avisa quando o servico para de responder com o aparelho em uso",
+    "Termometro: prints em partes unidos quando ha vinculo numerico seguro",
+    "Rotina: controle de tempo parado manual e pausa detectada com confirmacao",
+    "Analise com IA: tempo parado total, por dia, por dia da semana, manual x automatica e maior espera",
+    "Corrida Particular: pedagio estimado pelo tracado e rota tracejada no mapa e na imagem",
+    "569 testes aprovados"
   ]
 }
