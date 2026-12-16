@@ -1,21 +1,25 @@
 {
   "app": "Meu Trampo",
   "package": "com.motoristacontrole.app.debug",
-  "versionCode": 51,
-  "versionName": "1.5.11",
+  "versionCode": 52,
+  "versionName": "1.5.12",
   "minSupportedVersionCode": 42,
   "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.11/MeuTrampo-atualizado-v1.5.11-20261215-v51.apk",
-  "sha256": "B806C7CB7666A5118954EA8603739C0D51BE032D6D9DF7D74E39C87023B05D9D",
-  "sizeBytes": 74249109,
-  "publishedAt": "2026-12-15T23:06:04Z",
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.12/MeuTrampo-atualizado-v1.5.12-20261215-v52.apk",
+  "sha256": "1896B94291848E6E93821B0D0C7F3F826398154DB4561A74D7C1D8E28E1EDDE5",
+  "sizeBytes": 74281881,
+  "publishedAt": "2026-12-16T00:44:58Z",
   "notes": [
-    "Corrida Particular vira simulador: rota real automatica (OSRM) com distancia e duracao",
-    "Mapa da rota desenhado no proprio aplicativo, com origem e destino",
-    "Categorias de corrida (Pop, Moto, Comfort, Black, Particular) ajustando o preco fechado ao passageiro",
-    "Etapas A/B/C preenchidas automaticamente e recolhidas em Ajustar",
-    "Resumo da corrida compartilhavel em imagem PNG (somente o preco do passageiro)",
-    "Pedagio nao confirmado nao e tratado como zero",
-    "506 testes aprovados (8 novos: parser OSRM e precos por categoria)"
+    "Termometro: tarifa escolhida pelo contexto do R/km quando a tela tem varios valores",
+    "Termometro: ofertas da 99 sem botao de aceite tambem sao reconhecidas",
+    "Termometro: card volta 20 s depois de dispensado, se a oferta continuar",
+    "Termometro: origem Uber/99 decidida por marca explicita; motivo registrado",
+    "Termometro: categoria do bloqueio de privacidade no diagnostico, sem guardar texto",
+    "Analise com IA: resultado por dia, horarios, metas x realizado e comparacao por dia da semana",
+    "Analise com IA: estrategias por dia da semana so com amostra minima; datas por calendario",
+    "Corrida Particular: mapa ao fundo, menu de 60%, botao de recalcular no rodape",
+    "Corrida Particular: valores de referencia Uber/99, medidores explicativos e imagem com a rota",
+    "Orcamento e imagem ao passageiro sem lucro operacional",
+    "513 testes aprovados (7 novos de regressao com ofertas reais)"
   ]
 }
