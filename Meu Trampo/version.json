@@ -1,25 +1,21 @@
 {
   "app": "Meu Trampo",
   "package": "com.motoristacontrole.app.debug",
-  "versionCode": 52,
-  "versionName": "1.5.12",
+  "versionCode": 53,
+  "versionName": "1.5.13",
   "minSupportedVersionCode": 42,
   "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.12/MeuTrampo-atualizado-v1.5.12-20261215-v52.apk",
-  "sha256": "1896B94291848E6E93821B0D0C7F3F826398154DB4561A74D7C1D8E28E1EDDE5",
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.13/MeuTrampo-atualizado-v1.5.13-20261216-v53.apk",
+  "sha256": "623F016B468D37DF6A4599B887F371D47112F07B0974BBE12938AAA1F960CB47",
   "sizeBytes": 74281881,
-  "publishedAt": "2026-12-16T00:44:58Z",
+  "publishedAt": "2026-12-16T19:09:40Z",
   "notes": [
-    "Termometro: tarifa escolhida pelo contexto do R/km quando a tela tem varios valores",
-    "Termometro: ofertas da 99 sem botao de aceite tambem sao reconhecidas",
-    "Termometro: card volta 20 s depois de dispensado, se a oferta continuar",
-    "Termometro: origem Uber/99 decidida por marca explicita; motivo registrado",
-    "Termometro: categoria do bloqueio de privacidade no diagnostico, sem guardar texto",
-    "Analise com IA: resultado por dia, horarios, metas x realizado e comparacao por dia da semana",
-    "Analise com IA: estrategias por dia da semana so com amostra minima; datas por calendario",
-    "Corrida Particular: mapa ao fundo, menu de 60%, botao de recalcular no rodape",
-    "Corrida Particular: valores de referencia Uber/99, medidores explicativos e imagem com a rota",
-    "Orcamento e imagem ao passageiro sem lucro operacional",
-    "513 testes aprovados (7 novos de regressao com ofertas reais)"
+    "Termometro: duracao quebrada em linhas e unida antes da leitura (1 h + e 29 min)",
+    "Termometro: tempo fisicamente impossivel e descartado; leitura fica incompleta em vez de errada",
+    "Termometro: tentativas de captura reiniciam quando a oferta muda",
+    "Termometro: categoria e palavra do bloqueio de privacidade no diagnostico, sem guardar texto",
+    "Termometro: marca explicita decide Uber/99; motivo registrado no log",
+    "Laboratorio: texto completo de cada diagnostico recente exibido",
+    "518 testes aprovados (DurationJoinTest e novos casos reais)"
   ]
 }
