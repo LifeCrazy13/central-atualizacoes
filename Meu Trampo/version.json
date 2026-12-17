@@ -1,22 +1,21 @@
 {
   "app": "Meu Trampo",
   "package": "com.motoristacontrole.app.debug",
-  "versionCode": 54,
-  "versionName": "1.5.14",
+  "versionCode": 55,
+  "versionName": "1.5.15",
   "minSupportedVersionCode": 42,
   "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.14/MeuTrampo-atualizado-v1.5.14-20261216-v54.apk",
-  "sha256": "C135BF222AAC229F6F5A4BE6C1304C6ACF7367EC8994F7D7B1EC83AD52710C21",
-  "sizeBytes": 74363893,
-  "publishedAt": "2026-12-16T22:52:01Z",
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.15/MeuTrampo-atualizado-v1.5.15-20261216-v55.apk",
+  "sha256": "BF945508B3A177CCAE3A667ABBDBBB92749D2FA07C87A7B4D17775D64375F974",
+  "sizeBytes": 75783146,
+  "publishedAt": "2026-12-17T00:21:10Z",
   "notes": [
-    "Ferramentas: botoes neon Sentinela (configuracoes restritas) e Termometro (acessibilidade) com guia",
-    "Termometro: captura da tela inteira como fallback para pop-up sobreposto",
-    "Termometro: vigia de desconexao avisa quando o servico para de responder com o aparelho em uso",
-    "Termometro: prints em partes unidos quando ha vinculo numerico seguro",
-    "Rotina: controle de tempo parado manual e pausa detectada com confirmacao",
-    "Analise com IA: tempo parado total, por dia, por dia da semana, manual x automatica e maior espera",
-    "Corrida Particular: pedagio estimado pelo tracado e rota tracejada no mapa e na imagem",
-    "569 testes aprovados"
+    "Ferramentas: Sentinela e Termômetro acima da roda e seletor das duas páginas centralizado",
+    "Calendário de Metas agora se chama Criar Metas",
+    "Radar no painel flutuante: salvar a posição atual e ir ao ponto salvo mais próximo",
+    "Corrida Particular: começa uma corrida nova, botão Limpar, endereços visíveis, fundo estático e campos no topo",
+    "Despertador: cartão de som recolhido, com toque e volume à vista",
+    "Meta e tempo falados no alarme e no resumo de voz da Home",
+    "573 testes aprovados"
   ]
 }
