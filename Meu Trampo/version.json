@@ -1,18 +1,19 @@
 {
   "app": "Meu Trampo",
   "package": "com.motoristacontrole.app.debug",
-  "versionCode": 56,
-  "versionName": "1.5.16",
+  "versionCode": 57,
+  "versionName": "1.5.17",
   "minSupportedVersionCode": 42,
   "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.16/MeuTrampo-atualizado-v1.5.16-20261218-v56.apk",
-  "sha256": "2A88068EF6E161EADEAD53985A6F2CC65BF7C0B0C515B08D9B58094086529AE1",
-  "sizeBytes": 74396661,
-  "publishedAt": "2026-12-18T16:46:44Z",
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.17/MeuTrampo-atualizado-v1.5.17-20261218-v57.apk",
+  "sha256": "26B9FBFCB5415BED86D924068640078F1A57F389ED49082DF4D34B1213BCC675",
+  "sizeBytes": 74429429,
+  "publishedAt": "2026-12-18T19:06:57Z",
   "notes": [
-    "Leitura mais completa: aproveita o trecho único quando o outro vem incompleto",
-    "Painel do MT fora da captura da tela inteira",
-    "Não aceita tempo de viagem abaixo do selo 'Viagem longa (mais de 45 min)'",
-    "577 testes aprovados"
+    "Home com painel de desempenho em dois velocímetros (saldo líquido e meta bruta) e ações RESUMO, CUSTOS e CHECK LIST",
+    "Termômetro da semana em cartão escuro estilo cockpit, com marcha, barra segmentada e Meta/Executado/Pendente",
+    "Saldo do mês com pedais metálicos de Ganhos e Custos e mostrador em arco da meta",
+    "Guia de áudio 'Ouvir explicações da tela' removido da Home",
+    "584 testes aprovados"
   ]
 }
