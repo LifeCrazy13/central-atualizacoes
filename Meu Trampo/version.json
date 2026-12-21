@@ -1,19 +1,20 @@
 {
   "app": "Meu Trampo",
   "package": "com.motoristacontrole.app.debug",
-  "versionCode": 57,
-  "versionName": "1.5.17",
+  "versionCode": 58,
+  "versionName": "1.5.18",
   "minSupportedVersionCode": 42,
   "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.17/MeuTrampo-atualizado-v1.5.17-20261218-v57.apk",
-  "sha256": "26B9FBFCB5415BED86D924068640078F1A57F389ED49082DF4D34B1213BCC675",
-  "sizeBytes": 74429429,
-  "publishedAt": "2026-12-18T19:06:57Z",
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.18/MeuTrampo-atualizado-v1.5.18-20261220-v58.apk",
+  "sha256": "9C901916B3C9A1AF2CEEF77CE4508BA10847221629B91E9383380F05FC780E6B",
+  "sizeBytes": 74711550,
+  "publishedAt": "2026-12-21T01:15:21Z",
   "notes": [
-    "Home com painel de desempenho em dois velocímetros (saldo líquido e meta bruta) e ações RESUMO, CUSTOS e CHECK LIST",
-    "Termômetro da semana em cartão escuro estilo cockpit, com marcha, barra segmentada e Meta/Executado/Pendente",
-    "Saldo do mês com pedais metálicos de Ganhos e Custos e mostrador em arco da meta",
-    "Guia de áudio 'Ouvir explicações da tela' removido da Home",
-    "584 testes aprovados"
+    "Privacidade por nó no Termômetro: o botão 'Enviar mensagem' não interrompe mais a leitura; conversa, campo de digitação, senha e Pix continuam bloqueados",
+    "Leitura completa não é mais substituída por incompleta; histórico sem cards repetidos nem leituras não confirmadas",
+    "O valor do botão de aceite prevalece sobre a lista de contrapropostas e o Radar não vira oferta única",
+    "OCR com latência por etapa e imagem reduzida antes do reconhecimento (limite de 6 s mantido)",
+    "Painel de rotina da Home em estilo cockpit e histórico do Termômetro mais legível",
+    "606 testes aprovados; nada validado em aparelho"
   ]
 }
