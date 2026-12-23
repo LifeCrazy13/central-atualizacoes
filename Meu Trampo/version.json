@@ -1,20 +1,19 @@
 {
   "app": "Meu Trampo",
   "package": "com.motoristacontrole.app.debug",
-  "versionCode": 58,
-  "versionName": "1.5.18",
+  "versionCode": 59,
+  "versionName": "1.5.19",
   "minSupportedVersionCode": 42,
   "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.18/MeuTrampo-atualizado-v1.5.18-20261220-v58.apk",
-  "sha256": "9C901916B3C9A1AF2CEEF77CE4508BA10847221629B91E9383380F05FC780E6B",
-  "sizeBytes": 74711550,
-  "publishedAt": "2026-12-21T01:15:21Z",
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.19/MeuTrampo-atualizado-v1.5.19-20261223-v59.apk",
+  "sha256": "23C37D6BB6BF26519CC612EE83701197B254B44BD4A4837BAFE4378B4131CCD3",
+  "sizeBytes": 75152534,
+  "publishedAt": "2026-12-23T19:47:31Z",
   "notes": [
-    "Privacidade por nó no Termômetro: o botão 'Enviar mensagem' não interrompe mais a leitura; conversa, campo de digitação, senha e Pix continuam bloqueados",
-    "Leitura completa não é mais substituída por incompleta; histórico sem cards repetidos nem leituras não confirmadas",
-    "O valor do botão de aceite prevalece sobre a lista de contrapropostas e o Radar não vira oferta única",
-    "OCR com latência por etapa e imagem reduzida antes do reconhecimento (limite de 6 s mantido)",
-    "Painel de rotina da Home em estilo cockpit e histórico do Termômetro mais legível",
-    "606 testes aprovados; nada validado em aparelho"
+    "Painel de desempenho com dois velocímetros interligados como no modelo: mostrador maior na frente, zona de giro no anel externo, aro interno neon e agulha em lâmina com cubo escuro",
+    "Agulha do mostrador grande aponta a receita bruta do dia na escala em reais até a meta; acima da meta para no máximo mantendo o percentual e o aviso de excedente",
+    "Hora planejada e valor por hora maiores no chip do mostrador e números da escala sempre claros",
+    "Novo carro do cockpit em arte neon: faróis apagados em repouso e acesos com brilho quando a rotina está rodando",
+    "607 testes unitários aprovados; sem validação em aparelho"
   ]
 }
