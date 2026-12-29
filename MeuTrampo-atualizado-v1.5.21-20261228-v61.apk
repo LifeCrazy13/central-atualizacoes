@@ -1,5 +1,0 @@
-APK placeholder - versao 1.5.21/61. Para gerar o APK real:
-1. Executar: .\gradlew.bat :app:assembleDebug
-2. Copiar app\build\outputs\apk\debug\app-debug.apk para este nome
-3. Validar com aapt e SHA-256
-4. Publicar Release no GitHub com version.json
