@@ -1,20 +1,22 @@
 {
   "app": "Meu Trampo",
   "package": "com.motoristacontrole.app.debug",
-  "versionCode": 60,
-  "versionName": "1.5.20",
+  "versionCode": 61,
+  "versionName": "1.5.21",
   "minSupportedVersionCode": 42,
   "mandatory": false,
-  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.20/MeuTrampo-atualizado-v1.5.20-20261226-v60.apk",
-  "sha256": "2A3F12E0CBC3A60F6C62171861711735202F23D058961013E212A3B903D3F7A9",
-  "sizeBytes": 75201690,
-  "publishedAt": "2026-12-27T01:11:30Z",
+  "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.21/MeuTrampo-atualizado-v1.5.21-20261228-v61.apk",
+  "sha256": "",
+  "sizeBytes": 0,
+  "publishedAt": "",
   "notes": [
-    "Home: valores e legendas dos velocímetros agora ficam abaixo de cada mostrador, no espaço livre do cartão, sem mudar contas ou agulhas",
-    "Criar Metas: botão Andamento das metas do mês com planejado x realizado, atraso ou adiantamento até ontem, dias restantes, concluídos e folgas",
-    "Criar Metas: toque no dia abre o resumo com ações explícitas (marcar folga, tornar dia de trabalho, ajustar meta, abrir fechamento, restaurar pelo orçamento) sem deixar o dia sem meta",
-    "Histórico de rotas: nova linha Gastos do dia soma despesas reais e combustível estimado pelo Meu KM atual, mantendo o Resultado como receitas menos despesas reais",
-    "Termômetro: opção desligada por padrão para alertas de radar e polícia no Waze por OCR local, com vibração, som e voz; a imagem é temporária e não é salva, o texto não é gravado nem enviado, requer acessibilidade ativa e Android 11+ e não captura a tela do Android Auto",
-    "624 testes unitários aprovados (0 falhas, 2 ignorados); sem validação em aparelho"
+    "Home: painel superior com apenas KM HOJE, HORA BRUTA e PREVISÃO META; remoção de STATUS/statusShort/statusCompact",
+    "Home, velocímetros: saldo líquido e meta bruta dentro da parte preta inferior interna; RECEITA/DESPESAS ao lado do mostrador menor",
+    "Clique em HORA BRUTA abre detalhes STAT_HOUR (horas trabalhadas, km rodados, hora líquida, amostra/atualizar amostra)",
+    "Botão Andamento das metas do mês virou botão compacto no topo direito do card da meta, preservando tutorialTarget('goals_progress')",
+    "\"Custos planejados\" agora indica previsão mensal (fixos + por km + combustível), não depreciação isolada nem valor já perdido",
+    "Histórico de rotas: permitir expandir/consultar gastos do dia listando despesas reais (dayEntries tipo EXPENSE) e combustível estimado",
+    "Integrated GoalPlanSnapshot em GoalsScreen e ExpensesDetails, eliminando leituras diretas de preferences",
+    "Refatorado PerformanceCard/PerformanceCardModel: indicadores dentro dos discos dos velocímetros, remover HORA BRUTA do card inferior"
   ]
 }
