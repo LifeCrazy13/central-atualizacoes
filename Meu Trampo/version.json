@@ -6,8 +6,8 @@
   "minSupportedVersionCode": 42,
   "mandatory": false,
   "apkUrl": "https://github.com/LifeCrazy13/central-atualizacoes/releases/download/meu-trampo-v1.5.21/MeuTrampo-atualizado-v1.5.21-20261228-v61.apk",
-  "sha256": "",
-  "sizeBytes": 0,
+  "sha256": "7BFE3DA412525E8BD9F61BF5B994C7A36263E5CBC955294022612A6CE0EC9B46",
+  "sizeBytes": 248
   "publishedAt": "",
   "notes": [
     "Home: painel superior com apenas KM HOJE, HORA BRUTA e PREVISÃO META; remoção de STATUS/statusShort/statusCompact",
